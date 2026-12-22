@@ -1,4 +1,18 @@
 {
+  "conference": {
+    "title": "Conference",
+    "folder": "conference/",
+    "files": [
+      "Banquet and Confrence hall (1).webp",
+      "Banquet and Confrence hall (2).webp",
+      "Banquet and Confrence hall (3).webp",
+      "Banquet and Confrence hall (4).webp",
+      "confrence (1).webp",
+      "confrence (2).webp",
+      "confrence (3).webp",
+      "confrence (4).webp"
+    ]
+  },
   "executive-ac": {
     "title": "Executive Ac",
     "folder": "executive-ac/",
